@@ -20,8 +20,6 @@
       --blue: #4facfe;
       --purple: #8b5cf6;
       --emerald: #10b981;
-      --gold: #fbbf24;
-      --danger: #fb7185;
       --discord: #5865F2;
       --font: 'Plus Jakarta Sans', sans-serif;
       --display: 'Space Grotesk', sans-serif;
@@ -69,7 +67,6 @@
     }
 
     a { color: inherit; text-decoration: none; }
-    button, input, textarea, select { font: inherit; }
 
     .topbar {
       position: sticky;
@@ -157,12 +154,6 @@
       transition: width 0.25s;
     }
     .nav-links a:hover::after { width: 100%; }
-
-    .account {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
 
     .btn {
       border: 1px solid transparent;
@@ -387,23 +378,53 @@
       </nav>
 
       <div class="account">
-Discord
+        <a href="https://discord.com" target="_blank" class="btn btn-discord">Discord</a>
+      </div>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          CENTRUM MODÓW, PLUGINÓW &amp; SKRYPTÓW
+        </div>
+        <h1>
+          Witaj w <span class="gradient-text">AURASHOP</span>
+        </h1>
+        <p class="hero-desc">
+          Oficjalna strona projektu AuraShop — miejsce z modami, pluginami oraz skryptami.
+        </p>
 
-CENTRUM MODÓW, PLUGINÓW & SKRYPTÓW
+        <div class="hero-actions">
+          <a href="#oferta" class="btn btn-primary btn-large">Zobacz ofertę</a>
+          <a href="https://discord.com" target="_blank" class="btn btn-ghost btn-large">Dołącz na Discorda</a>
+        </div>
+      </div>
 
+      <div class="hero-visual">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="core-card">
+          <div class="core-icon">A</div>
+          <h3>AURASHOP</h3>
+          <p>Mody • Pluginy • Skrypty</p>
+        </div>
+      </div>
+    </section>
 
-Witaj w AURASHOP
-Oficjalna strona projektu AuraShop — miejsce z modami, pluginami oraz skryptami.
-Zobacz ofertę
-Dołącz na Discorda
+    <section class="section" id="oferta">
+      <div class="empty-box">
+        <h2>Oferta w przygotowaniu</h2>
+        <p>Aktualnie uzupełniamy katalog produktów. Skontaktuj się z nami na Discordzie, aby zapytać o dostępne mody, pluginy i skrypty.</p>
+        <a href="https://discord.com" target="_blank" class="btn btn-discord">Przejdź na Discorda</a>
+      </div>
+    </section>
+  </main>
 
-A
-AURASHOP
-Mody • Pluginy • Skrypty
-Oferta w przygotowaniu
-Aktualnie uzupełniamy katalog produktów. Skontaktuj się z nami na Discordzie, aby zapytać o dostępne mody, pluginy i skrypty.
-Przejdź na Discorda
-
-© 2026 AURASHOP
-
+  <footer id="kontakt">
+    © 2026 AURASHOP
+  </footer>
+</body>
+</html>
